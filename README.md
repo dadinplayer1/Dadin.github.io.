@@ -1,2 +1,7 @@
 # Dadin.github.io.
-Name baby alina
+nama saya :alina aprilia rahayu
+Saya lahir :
+umur saya :
+jenis kelamin :
+tinggal di :
+agama :
